@@ -1,13 +1,12 @@
 """
-test.py
+main.py
 ========
 Script de test autonome pour valider le système :
 
 - Téléchargement GitHub (petit ZIP)
-- Téléchargement Google Drive (petit ZIP)
 - Extraction dans /client
 - Nettoyage automatique des ZIP
-- Déplacement d'un fichier simple (.conf)
+- Déplacement d'un fichier simple (.xxml)
 """
 
 import os
@@ -19,8 +18,8 @@ from decompile import extract_zips, move_files
 # =========================
 # Repo public de ZIP
 GITHUB_OWNER = "KangerTechx"
-GITHUB_REPO = "wow-5.4.8"
-GITHUB_RELEASE_TAG = ""
+GITHUB_REPO = "dofus-2.51.4"
+GITHUB_RELEASE_TAG = "client-2.51.4"
 
 GITHUB_FILES = [
     "dofus-2.51.4.zip",
